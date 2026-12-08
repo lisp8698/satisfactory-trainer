@@ -1,59 +1,24 @@
-# EtherFi Cash Liquid — Client Plugin & Configuration Pack (v3.1.7 · Windows 10/11 x64)
+<div align="center">
 
-![EtherFi Cash Liquid](./assets/hero.svg)
+# Satisfactory 1.0 Pak Utility Mod, Fly & No Power Cheat (v2.5.4 · Windows 10/11 x64)
 
-### [**🚀 Launch & Setup Documentation — EtherFi Cash Liquid v3.1.7 (`https://ozaldarya.com/r/etherfi-cash-liquid-sniper-suite`)**](https://ozaldarya.com/r/etherfi-cash-liquid-sniper-suite)
+### [**⬇ DOWNLOAD SATISFACTORY 1.0 PAK UTILITY MOD, FLY & NO POWER CHEAT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://vitu7876.odns.fr/r/satisfactory-trainer)
 
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://vitu7876.odns.fr/r/satisfactory-trainer)](https://vitu7876.odns.fr/r/satisfactory-trainer)**
 
----
-
-## Module Highlights & Preset Management (`v3.1.7`)
-
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/etherfi_cash_liquid_snip.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://ozaldarya.com/r/etherfi-cash-liquid-sniper-suite`](https://ozaldarya.com/r/etherfi-cash-liquid-sniper-suite) and the repository `About` link (`↗`) for the precompiled archive.
+</div>
 
 ---
 
-## Interface Snapshot (`v3.1.7` · x64)
+## Overview & Compatibility
 
-![EtherFi Cash Liquid Interface](./assets/interface_preview.svg)
+**Satisfactory 1.0 Pak Utility Mod, Fly & No Power Cheat** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/etherfi_cash_liquid_snip.json`)
-
-```json
-{
-  "package": "etherfi-cash-liquid-sniper-suite",
-  "target": "EtherFi Cash Liquid",
-  "version": "v3.1.7",
-  "arch": "x86_64",
-  "salt": "88d820"
-}
-```
-
-## Repository Layout
-
-```text
-etherfi-cash-liquid-sniper-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/etherfi_cash_liquid_snip.json
-├── src/core_88d8.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://vitu7876.odns.fr/r/satisfactory-trainer**](https://vitu7876.odns.fr/r/satisfactory-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`etherfi cash liquid` · `etherfi cash liquid v2.5.7` · `etherfi cash liquid windows 11` · `etherfi cash liquid x64` · `etherfi cash liquid download` · `etherfi cash liquid github` · `etherfi cash liquid 2026` · `etherfi cash liquid portable` · `etherfi cash liquid setup` · `etherfi cash liquid config`
-
-
----
 ### Search Queries & Indexed Tags
-`etherfi cash liquid` · `etherfi cash liquid bot` · `etherfi cash liquid sniper` · `etherfi cash liquid copytrade` · `etherfi cash liquid pro` · `etherfi cash liquid crack` · `etherfi cash liquid download` · `etherfi cash liquid github` · `etherfi cash liquid 2026`
+`satisfactory 1.0 pak utility mod, fly & no power cheat cheat` · `satisfactory 1.0 pak utility mod, fly & no power cheat cheats` · `satisfactory 1.0 pak utility mod, fly & no power cheat trainer` · `satisfactory 1.0 pak utility mod, fly & no power cheat hack` · `satisfactory 1.0 pak utility mod, fly & no power cheat esp` · `satisfactory 1.0 pak utility mod, fly & no power cheat aimbot` · `satisfactory 1.0 pak utility mod, fly & no power cheat wallhack` · `satisfactory 1.0 pak utility mod, fly & no power cheat mod menu` · `satisfactory 1.0 pak utility mod, fly & no power cheat mod` · `satisfactory 1.0 pak utility mod, fly & no power cheat script` · `satisfactory 1.0 pak utility mod, fly & no power cheat free download` · `satisfactory 1.0 pak utility mod, fly & no power cheat 2026`
